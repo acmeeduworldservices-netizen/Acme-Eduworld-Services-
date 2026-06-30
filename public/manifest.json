@@ -1,0 +1,17 @@
+{
+  "name": "Apogee Edu-World",
+  "short_name": "Apogee",
+  "description": "Apogee Edu-World Academic Application",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "/src/assets/images/app_launcher_icon_1781799126009.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}

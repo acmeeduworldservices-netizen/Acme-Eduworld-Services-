@@ -1,0 +1,385 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+:root {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", var(--font-sans);
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Default Deep Midnight Theme Slate Palette (Cosmic Lapis & Amethyst Edition) */
+  --slate-50: #ffffff;
+  --slate-100: #f1f5f9;       /* Radiant silver-slate primary text */
+  --slate-200: #cbd5e1;       /* Metallic secondary text */
+  --slate-300: #94a3b8;       /* Periwinkle subtext */
+  --slate-400: #64748b;       /* Silky body captions */
+  --slate-500: #475569;       /* Fine slate line accents */
+  --slate-600: #1e293b;       /* Crisp deep borders */
+  --slate-705: #0f172a;       /* Lapis panel highlights */
+  --slate-800: #0b0f19;       /* High-end metallic obsidian card backgrounds */
+  --slate-900: #030712;       /* Deepest luxury cosmic navy base background */
+  --slate-950: #010204;       /* Absolute midnight space black */
+
+  /* Vibrant Emerald Teal Accent (Mapped to --emerald variables as the elegant base) */
+  --emerald-50: #f0fdfa;
+  --emerald-100: #ccfbf1;
+  --emerald-200: #99f6e4;
+  --emerald-300: #5eead4;
+  --emerald-400: #2dd4bf;
+  --emerald-450: #14b8a6;
+  --emerald-500: #0d9488;       /* Glowing Teal-Mint primary accent */
+  --emerald-600: #0f766e;
+  --emerald-605: #0d9488;
+  --emerald-650: #115e59;
+  --emerald-700: #134e4a;
+  --emerald-800: #0f2e2b;
+  --emerald-850: #0a2523;
+  --emerald-900: #041413;
+  --emerald-950: #010807;
+
+  /* Royal Academic Gold Accents (Mapped to --brand variables) */
+  --brand-50: #fffbeb;
+  --brand-100: #fef3c7;
+  --brand-500: #f59e0b;       /* Pure Gold */
+  --brand-600: #d97706;       /* Warm Ochre Amber */
+  --brand-700: #b45309;       /* Scholarly Dark Bronze */
+  --brand-900: #78350f;
+
+  /* Subtle background pattern parameters */
+  --pattern-color: rgba(99, 102, 241, 0.08);
+  --pattern-color-glow: rgba(99, 102, 241, 0.03);
+  --pattern-color-glow-secondary: rgba(168, 85, 247, 0.03);
+}
+
+/* Classic Corporate Light Theme overrides (Luxury Alabaster Cashmere) */
+:root.light, :root[data-theme="light"], html.light, html[data-theme="light"] {
+  /* Swap colors completely: dark background becomes alabaster ivory, dark text becomes pine-charcoal */
+  --slate-50: #fffdfc;        /* Main wrapper stays bright warm ivory */
+  --slate-100: #121826;       /* Intense charcoal midnight-navy for ultimate readability */
+  --slate-200: #232d42;       /* Deep navy-slate secondary text */
+  --slate-300: #3d4d68;       /* Muted luxury slate subtext */
+  --slate-400: #5c6f8a;       /* Silky slate body text */
+  --slate-500: #8194ad;       /* Cool silver-gray labels */
+  --slate-600: #e2e8f0;       /* Crisp light slate borders */
+  --slate-705: #f8fafc;       /* Extremely clean, light milk-white backgrounds */
+  --slate-800: #edf2f7;       /* Soft structured divider/gray panels */
+  --slate-900: #ffffff;       /* Pure white base layout panels */
+  --slate-950: #ffffff;       /* Pure white elements */
+
+  /* Light theme active highlighting: premium readable gold/emerald accents */
+  --emerald-50: #0f4c3a;       /* Dark evergreen label */
+  --emerald-100: #093025;
+  --emerald-200: #115e46;
+  --emerald-300: #0f765c;
+  --emerald-400: #0d9472;
+  --emerald-450: #0d9472;
+  --emerald-500: #1b4d3e;       /* Scholars deep forest green */
+  --emerald-600: #2d6b59;
+  --emerald-605: #1b4d3e;
+  --emerald-650: #2d6b59;
+  --emerald-700: #e6fcf4;       /* Light minty glow background */
+  --emerald-800: #f0fdf8;
+  --emerald-900: #f0fdf8;
+  --emerald-950: #f0fdf8;
+
+  /* Premium Academic Ochre (mapped to --brand variables) */
+  --brand-50: #78350f;          /* Deep bronze labels */
+  --brand-100: #92400e;
+  --brand-500: #b45309;         /* Scholarly Gold */
+  --brand-600: #d97706;         /* Bright Amber Gold */
+  --brand-700: #fef3c7;         /* Soft gold light background */
+  --brand-900: #fefbeb;
+
+  /* Light theme pattern colors */
+  --pattern-color: rgba(99, 102, 241, 0.05);
+  --pattern-color-glow: rgba(99, 102, 241, 0.015);
+  --pattern-color-glow-secondary: rgba(168, 85, 247, 0.015);
+}
+
+/* High Contrast Mode Overrides (Accessibility WCAG AAA Compliance) */
+:root.high-contrast, :root[data-contrast="high"], html.high-contrast {
+  /* Slate variable swaps for extreme high contrast black & white */
+  --slate-50: #000000;        /* Backgrounds become pure black */
+  --slate-100: #ffffff;       /* Texts become pure white */
+  --slate-200: #ffffff;
+  --slate-300: #ffffff;
+  --slate-400: #ffffff;
+  --slate-500: #ffffff;
+  --slate-600: #ffffff;       /* Borders become solid bold white */
+  --slate-705: #111111;       /* Solid dark cards */
+  --slate-800: #1a1a1a;       /* Solid dark secondary states */
+  --slate-900: #000000;       /* Base layout wrapper absolute black */
+  --slate-950: #000000;       
+
+  /* High Contrast Emerald / Active Highlight variables */
+  --emerald-50: #000000;
+  --emerald-100: #ffffff;
+  --emerald-200: #ffff00;     /* Vibrant yellow markers */
+  --emerald-300: #ffff00;
+  --emerald-400: #ffff00;
+  --emerald-450: #ffff00;
+  --emerald-500: #ffff00;
+  --emerald-600: #ffff00;
+  --emerald-605: #ffff00;
+  --emerald-650: #ffff00;
+  --emerald-700: #000000;
+  --emerald-800: #000000;
+  --emerald-900: #000000;
+  --emerald-950: #000000;
+
+  /* Brand Accents */
+  --brand-50: #000000;
+  --brand-100: #ffffff;
+  --brand-500: #ffff00;
+  --brand-600: #ffff00;
+  --brand-700: #ffffff;
+  --brand-900: #000000;
+}
+
+/* Accessible helper utility styles when High Contrast is enabled */
+html.high-contrast *,
+.high-contrast * {
+  text-shadow: none !important;
+  box-shadow: none !important;
+  text-decoration-thickness: 2px !important;
+}
+
+html.high-contrast *:focus-visible,
+.high-contrast *:focus-visible,
+html.high-contrast *:focus,
+.high-contrast *:focus {
+  outline: 4px solid #ffff00 !important;
+  outline-offset: 3px !important;
+  z-index: 99999 !important;
+}
+
+/* Eliminate transparent overlays, enforce solid white borders on elements that are interactive */
+html.high-contrast a,
+.high-contrast a,
+html.high-contrast button,
+.high-contrast button {
+  border-width: 2px !important;
+  border-color: #ffffff !important;
+  color: #ffffff !important;
+  background-image: none !important;
+}
+
+/* Ensure selected tabs and critical call-to-actions stand out as neon yellow markers */
+html.high-contrast [aria-current="page"],
+.high-contrast [aria-current="page"],
+html.high-contrast [aria-selected="true"],
+.high-contrast [aria-selected="true"],
+html.high-contrast .bg-amber-500,
+.high-contrast .bg-amber-500,
+html.high-contrast .bg-emerald-605,
+.high-contrast .bg-emerald-605 {
+  background-color: #ffff00 !important;
+  color: #000000 !important;
+  border-color: #000000 !important;
+  font-weight: 900 !important;
+}
+
+/* For image content, add thick high contrast borders */
+html.high-contrast img,
+.high-contrast img {
+  border: 3px solid #ffffff !important;
+  filter: contrast(1.1) !important;
+}
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", var(--font-sans);
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-brand-50: var(--brand-50);
+  --color-brand-100: var(--brand-100);
+  --color-brand-500: var(--brand-500);
+  --color-brand-600: var(--brand-600);
+  --color-brand-700: var(--brand-700);
+  --color-brand-900: var(--brand-900);
+  
+  --color-primary-50: #fafaf9;
+  --color-primary-100: #f5f5f4;
+  --color-primary-600: #57534e;
+  --color-primary-900: #1c1917;
+
+  /* Premium theme overrides to skin entire app with Royal Crimson & Deep Midnight */
+  --color-emerald-50: var(--emerald-50);
+  --color-emerald-100: var(--emerald-100);
+  --color-emerald-200: var(--emerald-200);
+  --color-emerald-300: var(--emerald-300);
+  --color-emerald-400: var(--emerald-400);
+  --color-emerald-450: var(--emerald-450);
+  --color-emerald-500: var(--emerald-500);
+  --color-emerald-600: var(--emerald-600);
+  --color-emerald-605: var(--emerald-605);
+  --color-emerald-650: var(--emerald-650);
+  --color-emerald-700: var(--emerald-700);
+  --color-emerald-800: var(--emerald-800);
+  --color-emerald-850: #2a030d;
+  --color-emerald-900: var(--emerald-900);
+  --color-emerald-950: var(--emerald-950);
+
+  /* Radiant Champagne/Gold accents for contrast */
+  --color-teal-50: #fdf8f6;
+  --color-teal-100: #f2e8e5;
+  --color-teal-400: #fca5a5;
+  --color-teal-500: #f87171; 
+  --color-teal-600: #dc2626; 
+  --color-teal-700: #b91c1c;
+
+  /* Sleek modern deep navy-slate background override */
+  --color-slate-50: var(--slate-50);
+  --color-slate-100: var(--slate-100);
+  --color-slate-200: var(--slate-200);
+  --color-slate-300: var(--slate-300);
+  --color-slate-400: var(--slate-400);
+  --color-slate-500: var(--slate-500);
+  --color-slate-600: var(--slate-600);
+  --color-slate-705: var(--slate-705);
+  --color-slate-800: var(--slate-800);
+  --color-slate-900: var(--slate-900);
+  --color-slate-950: var(--slate-950);
+}
+
+@layer utilities {
+  .hide-scrollbar {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+  }
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .bg-grid-pattern {
+    background-size: 44px 44px;
+    background-image: 
+      linear-gradient(to right, var(--pattern-color) 1px, transparent 1px),
+      linear-gradient(to bottom, var(--pattern-color) 1px, transparent 1px);
+  }
+
+  .pattern-grid {
+    background-size: 44px 44px;
+    background-image: 
+      linear-gradient(to right, var(--pattern-color) 1px, transparent 1px),
+      linear-gradient(to bottom, var(--pattern-color) 1px, transparent 1px);
+  }
+  
+  .pattern-dots {
+    background-size: 24px 24px;
+    background-image: 
+      radial-gradient(circle, var(--pattern-color) 1.2px, transparent 1.2px);
+  }
+  
+  .pattern-mesh {
+    background-size: 100px 100px;
+    background-image: 
+      radial-gradient(circle at 20% 30%, var(--pattern-color-glow) 0%, transparent 60%),
+      radial-gradient(circle at 80% 70%, var(--pattern-color-glow-secondary) 0%, transparent 60%),
+      radial-gradient(circle at 1px 1px, var(--pattern-color) 1.5px, transparent 1.5px);
+  }
+  
+  .pattern-clean {
+    background-image: none;
+  }
+  
+  .luxury-blur-glow {
+    position: relative;
+  }
+  
+  .luxury-blur-glow::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    box-shadow: 0 0 40px rgba(99, 102, 241, 0.15);
+    opacity: 0.6;
+    z-index: -1;
+    pointer-events: none;
+  }
+  
+  .gold-glow {
+    box-shadow: 0 0 25px rgba(245, 158, 11, 0.2);
+  }
+}
+
+/* Custom scrollbars with luxury touch */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(99, 102, 241, 0.12);
+  border-radius: 99px;
+  border: 2px solid transparent;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(99, 102, 241, 0.3);
+}
+
+/* Elegant and ultra-smooth global theme cross-fade transition */
+.theme-in-transition,
+.theme-in-transition * {
+  transition-property: background-color, border-color, color, fill, stroke, box-shadow !important;
+  transition-duration: 600ms !important;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.6s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Print Specific Layout Architecture */
+@media print {
+  /* Hide standard web layouts automatically */
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+  
+  header, footer, nav, section, dialog, .print\:hidden, [role="dialog"]:not(#printable-brochure-container) {
+    display: none !important;
+    height: 0 !important;
+    overflow: hidden !important;
+  }
+  
+  /* Reset and isolate print layout target */
+  body * {
+    visibility: hidden !important;
+  }
+  
+  #printable-brochure-container,
+  #printable-brochure-container * {
+    visibility: visible !important;
+  }
+  
+  #printable-brochure-container {
+    position: absolute !important;
+    left: 0 !important;
+    top: 0 !important;
+    width: 210mm !important;
+    height: 297mm !important; /* Standard A4 size */
+    padding: 2.2cm !important;
+    margin: 0 !important;
+    border: none !important;
+    box-shadow: none !important;
+    background: #ffffff !important;
+    color: #0f172a !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+}
+

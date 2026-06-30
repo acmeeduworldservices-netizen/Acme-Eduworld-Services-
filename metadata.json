@@ -1,0 +1,6 @@
+{
+  "name": "ACME EduWorld Services",
+  "description": "Premium corporate portal and interactive agency matrix for ACME EduWorld Services - a leading Educational, Training, Research, and Human Capital Development Company.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

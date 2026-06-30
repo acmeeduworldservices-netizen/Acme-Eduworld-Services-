@@ -1,0 +1,20 @@
+# robots.txt for ACME EduWorld Services (https://www.acmeeduworld.com.ng)
+# Optimized for Googlebot and other web crawlers to index key academic departments & flagship programs.
+
+User-agent: *
+Allow: /
+Allow: /?tab=divisions
+Allow: /?tab=programs
+Allow: /?tab=cbt
+Allow: /?tab=roadmap
+Allow: /?tab=search
+Allow: /?tab=orgchart
+
+# Prevent indexing of secure portal sessions
+Disallow: /?tab=portal
+
+# Host directive to reinforce primary domain authority
+Host: https://www.acmeeduworld.com.ng
+
+# Sitemap path
+Sitemap: https://www.acmeeduworld.com.ng/sitemap.json

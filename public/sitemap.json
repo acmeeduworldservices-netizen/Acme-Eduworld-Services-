@@ -1,0 +1,60 @@
+{
+  "hostname": "https://www.acmeeduworld.com.ng",
+  "lastmod": "2026-06-15",
+  "urls": [
+    {
+      "path": "/",
+      "changefreq": "daily",
+      "priority": 1.0,
+      "title": "Home - ACME EduWorld Services"
+    },
+    {
+      "path": "/?tab=divisions",
+      "changefreq": "weekly",
+      "priority": 0.8,
+      "title": "8 Corporate Divisions - ACME Academic Matrix"
+    },
+    {
+      "path": "/?tab=programs",
+      "changefreq": "weekly",
+      "priority": 0.9,
+      "title": "Flagship Professional Programs & Certifications"
+    },
+    {
+      "path": "/?tab=cbt",
+      "changefreq": "daily",
+      "priority": 0.9,
+      "title": "Interactive JAMB & WAEC Online CBT Center"
+    },
+    {
+      "path": "/?tab=orgchart",
+      "changefreq": "monthly",
+      "priority": 0.6,
+      "title": "Corporate Governance & Directorate Org Structure"
+    },
+    {
+      "path": "/?tab=roadmap",
+      "changefreq": "monthly",
+      "priority": 0.7,
+      "title": "10-Year Strategic Growth Roadmap"
+    },
+    {
+      "path": "/?tab=search",
+      "changefreq": "weekly",
+      "priority": 0.7,
+      "title": "Service Directory & Tuition Calculator"
+    },
+    {
+      "path": "/?tab=portal",
+      "changefreq": "daily",
+      "priority": 0.8,
+      "title": "Secure Student & Client Workspace Portal"
+    },
+    {
+      "path": "/?tab=inquiries",
+      "changefreq": "weekly",
+      "priority": 0.8,
+      "title": "Institutional Proposals & Consultancy Inquiries"
+    }
+  ]
+}
